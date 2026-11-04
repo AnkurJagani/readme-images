@@ -1,0 +1,31 @@
+Privacy Policy - Antim Yatra
+
+Privacy Policy
+
+DRAFT TEMPLATE - have it reviewed and edit every placeholder before publishing.
+
+Antim Yatra ("the app") helps you create condolence / prayer-meeting cards and share them.
+
+What we collect
+
+Guest use: cards, photos and family names/phone numbers you type stay only on your phone. We do not receive them.
+
+If you sign in (Google or email): your email address, name, and a unique account ID; and a backup of your cards and photos (names, dates, venues, phone numbers you entered, and the photo you chose) stored in Google Firebase.
+
+Your chosen cities/districts and language are kept on your phone.
+
+How we use it
+
+Only to run the app: sign you in, back up and restore your cards. We do not sell your data or use it for advertising.
+
+Who processes it
+
+Google Firebase (Authentication, Firestore, Cloud Storage) processes data on our behalf.
+
+Your choices and deleting your data
+
+You can delete your account in the app: Settings → Delete account. This permanently deletes your account and all backed-up cards and photos. See how to delete your account.
+
+Contact
+
+support@YOUR-DOMAIN.example
