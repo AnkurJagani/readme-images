@@ -1,0 +1,496 @@
+{
+ "version": 1,
+ "templates": [
+  {
+   "id": "gulabi",
+   "nameGu": "ગુલાબી",
+   "nameEn": "Rose",
+   "tier": "GUEST",
+   "bg": [
+    "#FFF8F4",
+    "#FCE8E1"
+   ],
+   "headerBg": "#0E8F6E",
+   "ring": "#C62F3A",
+   "nameText": "#1B1B1B",
+   "body": "#2B2B2B",
+   "muted": "#6B5B58",
+   "eventBg": "#E5188A",
+   "venueBg": "#151515",
+   "frameStyle": "LINE",
+   "line": "#C62F3A",
+   "lineWidth": 5,
+   "lineInset": 34,
+   "props": {
+    "garland": "garland-rose",
+    "lamps": "lamps-pair"
+   }
+  },
+  {
+   "id": "aasmani",
+   "nameGu": "આસમાની",
+   "nameEn": "Sky",
+   "tier": "GUEST",
+   "bg": [
+    "#CFE8FA",
+    "#B2D8F4"
+   ],
+   "headerBg": "#1565C0",
+   "ring": "#1565C0",
+   "nameText": "#0D3B78",
+   "body": "#123A63",
+   "muted": "#4F6F8F",
+   "eventBg": "#1565C0",
+   "venueBg": "#E3F1FC",
+   "panel": "#FFFFFF",
+   "panelInset": 40,
+   "venueText": "#0D3B78",
+   "props": {
+    "flowers": "flowers-lotus"
+   }
+  },
+  {
+   "id": "royal",
+   "nameGu": "રોયલ બ્લુ",
+   "nameEn": "Royal Blue",
+   "tier": "MEMBER",
+   "bg": [
+    "#353A9E",
+    "#353A9E"
+   ],
+   "headerBg": "#16405F",
+   "ring": "#16405F",
+   "nameText": "#FFFFFF",
+   "body": "#1F2A44",
+   "muted": "#55607A",
+   "eventBg": "#16405F",
+   "venueBg": "#353A9E",
+   "panel": "#FFFFFF",
+   "panelInset": 30,
+   "nameBar": "#F28C1B",
+   "greeting": true,
+   "props": {
+    "lamps": "lamps-pair"
+   }
+  },
+  {
+   "id": "olive",
+   "nameGu": "ઓલિવ",
+   "nameEn": "Olive",
+   "tier": "MEMBER",
+   "bg": [
+    "#F1F1EC",
+    "#E2E2D9"
+   ],
+   "headerBg": "#4A4A4A",
+   "ring": "#7C7A58",
+   "nameText": "#FFFFFF",
+   "body": "#2B2B2B",
+   "muted": "#69665A",
+   "eventBg": "#7C7A58",
+   "venueBg": "#4A4A4A",
+   "frameStyle": "LINE",
+   "line": "#7C7A58",
+   "lineWidth": 6,
+   "lineInset": 30,
+   "nameBar": "#4A4A4A",
+   "props": {
+    "lamps": "lamps-pair"
+   }
+  },
+  {
+   "id": "kesari",
+   "nameGu": "કેસરી",
+   "nameEn": "Saffron",
+   "tier": "MEMBER",
+   "bg": [
+    "#FFF3E0",
+    "#FFD9A8"
+   ],
+   "headerBg": "#E65100",
+   "ring": "#E65100",
+   "nameText": "#4E2A00",
+   "body": "#3E2A12",
+   "muted": "#7A5A33",
+   "eventBg": "#E65100",
+   "venueBg": "#4E2A00",
+   "frameStyle": "DOUBLE",
+   "line": "#D9822B",
+   "lineWidth": 4,
+   "lineInset": 30,
+   "headerStyle": "RIBBON",
+   "ringStyle": "DOUBLE",
+   "props": {
+    "garland": "garland-marigold",
+    "lamps": "lamps-pair"
+   }
+  },
+  {
+   "id": "chandan",
+   "nameGu": "ચંદન",
+   "nameEn": "Sandalwood",
+   "tier": "MEMBER",
+   "bg": [
+    "#FBF6EC",
+    "#EFE3CC"
+   ],
+   "headerBg": "#6D4C1F",
+   "ring": "#8D6E3F",
+   "nameText": "#4A3414",
+   "body": "#3B2B14",
+   "muted": "#7E6A4A",
+   "eventBg": "#8D6E3F",
+   "venueBg": "#4A3414",
+   "frameStyle": "CORNERS",
+   "line": "#8D6E3F",
+   "lineWidth": 6,
+   "lineInset": 36,
+   "headerStyle": "ORNAMENT",
+   "ringStyle": "DOUBLE",
+   "props": {
+    "lamps": "lamps-pair"
+   }
+  },
+  {
+   "id": "shyam",
+   "nameGu": "શ્યામ",
+   "nameEn": "Shyam Blue",
+   "tier": "MEMBER",
+   "bg": [
+    "#0F2A5C",
+    "#0B1E44"
+   ],
+   "headerBg": "#0F2A5C",
+   "ring": "#C9A227",
+   "nameText": "#0F2A5C",
+   "body": "#1B2B4D",
+   "muted": "#5A6C94",
+   "eventBg": "#0F2A5C",
+   "venueBg": "#C9A227",
+   "panel": "#F4F7FF",
+   "panelInset": 34,
+   "headerStyle": "RIBBON",
+   "venueText": "#1B1B1B",
+   "ringStyle": "DOUBLE",
+   "greeting": true,
+   "props": {
+    "lamps": "lamps-pair",
+    "flowers": "flowers-lotus"
+   }
+  },
+  {
+   "id": "tulsi",
+   "nameGu": "તુલસી",
+   "nameEn": "Tulsi Green",
+   "tier": "MEMBER",
+   "bg": [
+    "#EAF6EA",
+    "#CDE8CF"
+   ],
+   "headerBg": "#2E7D32",
+   "ring": "#2E7D32",
+   "nameText": "#1B4D1F",
+   "body": "#1F3A22",
+   "muted": "#4F7552",
+   "eventBg": "#2E7D32",
+   "venueBg": "#1B4D1F",
+   "frameStyle": "LINE",
+   "line": "#2E7D32",
+   "lineWidth": 5,
+   "lineInset": 32,
+   "props": {
+    "corners": "corners-floral"
+   }
+  },
+  {
+   "id": "kamal",
+   "nameGu": "કમળ",
+   "nameEn": "Lotus",
+   "tier": "MEMBER",
+   "bg": [
+    "#FFF0F5",
+    "#F8D7E5"
+   ],
+   "headerBg": "#AD1457",
+   "ring": "#AD1457",
+   "nameText": "#880E4F",
+   "body": "#4A1F36",
+   "muted": "#8A5A74",
+   "eventBg": "#AD1457",
+   "venueBg": "#880E4F",
+   "panel": "#FFFFFF",
+   "panelInset": 36,
+   "props": {
+    "flowers": "flowers-lotus",
+    "lamps": "lamps-pair"
+   }
+  },
+  {
+   "id": "shweta",
+   "nameGu": "શ્વેત",
+   "nameEn": "Pure White",
+   "tier": "MEMBER",
+   "bg": [
+    "#FFFFFF",
+    "#F5F5F5"
+   ],
+   "headerBg": "#8A6D1F",
+   "ring": "#C9A227",
+   "nameText": "#222222",
+   "body": "#2B2B2B",
+   "muted": "#777777",
+   "eventBg": "#8A6D1F",
+   "venueBg": "#222222",
+   "frameStyle": "DOUBLE",
+   "line": "#C9A227",
+   "lineWidth": 4,
+   "lineInset": 30,
+   "headerStyle": "ORNAMENT",
+   "ringStyle": "DOUBLE",
+   "props": {
+    "lamps": "lamps-pair"
+   }
+  },
+  {
+   "id": "maroon",
+   "nameGu": "મરૂન",
+   "nameEn": "Maroon",
+   "tier": "MEMBER",
+   "bg": [
+    "#FFF7EE",
+    "#F6E3CF"
+   ],
+   "headerBg": "#7B1E2B",
+   "ring": "#7B1E2B",
+   "nameText": "#5A141F",
+   "body": "#3A1A1F",
+   "muted": "#7B5A60",
+   "eventBg": "#7B1E2B",
+   "venueBg": "#3A1A1F",
+   "frameStyle": "LINE",
+   "line": "#7B1E2B",
+   "lineWidth": 6,
+   "lineInset": 30,
+   "headerStyle": "RIBBON",
+   "props": {
+    "garland": "garland-rose",
+    "lamps": "lamps-pair"
+   }
+  },
+  {
+   "id": "saadu",
+   "nameGu": "સાદું",
+   "nameEn": "Simple",
+   "tier": "MEMBER",
+   "bg": [
+    "#FFFFFF",
+    "#FFFFFF"
+   ],
+   "headerBg": "#222222",
+   "ring": "#222222",
+   "nameText": "#111111",
+   "body": "#222222",
+   "muted": "#777777",
+   "eventBg": "#222222",
+   "venueBg": "#444444",
+   "frameStyle": "LINE",
+   "line": "#222222",
+   "lineWidth": 3,
+   "lineInset": 36,
+   "headerStyle": "ORNAMENT"
+  },
+  {
+   "id": "sandhya",
+   "nameGu": "સંધ્યા",
+   "nameEn": "Sunset",
+   "tier": "MEMBER",
+   "bg": [
+    "#FFE9D6",
+    "#FFC9A3"
+   ],
+   "headerBg": "#D84315",
+   "ring": "#D84315",
+   "nameText": "#7A2B0F",
+   "body": "#4A2A1A",
+   "muted": "#8A5A44",
+   "eventBg": "#D84315",
+   "venueBg": "#5D2410",
+   "panel": "#FFFBF7",
+   "panelInset": 34,
+   "props": {
+    "garland": "garland-marigold"
+   }
+  },
+  {
+   "id": "morpankh",
+   "nameGu": "મોરપંખ",
+   "nameEn": "Peacock",
+   "tier": "MEMBER",
+   "bg": [
+    "#E0F4F1",
+    "#B7E3DD"
+   ],
+   "headerBg": "#00695C",
+   "ring": "#00695C",
+   "nameText": "#00453D",
+   "body": "#13403B",
+   "muted": "#4E7D77",
+   "eventBg": "#00695C",
+   "venueBg": "#00453D",
+   "panel": "#FFFFFF",
+   "panelInset": 36,
+   "headerStyle": "RIBBON",
+   "ringStyle": "DOUBLE",
+   "props": {
+    "corners": "corners-floral",
+    "lamps": "lamps-pair"
+   }
+  },
+  {
+   "id": "shanti",
+   "nameGu": "શાંતિ",
+   "nameEn": "Calm",
+   "tier": "MEMBER",
+   "bg": [
+    "#F3F6FA",
+    "#E1E8F0"
+   ],
+   "headerBg": "#34536E",
+   "ring": "#5C7C99",
+   "nameText": "#22384A",
+   "body": "#2A3F52",
+   "muted": "#6B8296",
+   "eventBg": "#5C7C99",
+   "venueBg": "#22384A",
+   "frameStyle": "LINE",
+   "line": "#5C7C99",
+   "lineWidth": 4,
+   "lineInset": 34,
+   "headerStyle": "ORNAMENT",
+   "props": {
+    "flowers": "flowers-lotus"
+   }
+  },
+  {
+   "id": "suvarn",
+   "nameGu": "સુવર્ણ",
+   "nameEn": "Gold",
+   "tier": "MEMBER",
+   "bg": [
+    "#3B2A1A",
+    "#2A1C10"
+   ],
+   "headerBg": "#8A6D1F",
+   "ring": "#C9A227",
+   "nameText": "#4A3414",
+   "body": "#3B2B14",
+   "muted": "#7E6A4A",
+   "eventBg": "#8A6D1F",
+   "venueBg": "#3B2A1A",
+   "panel": "#FFF9EA",
+   "panelInset": 32,
+   "frameStyle": "DOUBLE",
+   "line": "#C9A227",
+   "lineWidth": 4,
+   "lineInset": 44,
+   "headerStyle": "RIBBON",
+   "ringStyle": "DOUBLE",
+   "props": {
+    "lamps": "lamps-pair",
+    "garland": "garland-marigold"
+   }
+  },
+  {
+   "id": "tilak",
+   "nameGu": "તિલક",
+   "nameEn": "Tilak Red",
+   "tier": "MEMBER",
+   "bg": [
+    "#FFF4F2",
+    "#FADBD5"
+   ],
+   "headerBg": "#C62828",
+   "ring": "#C62828",
+   "nameText": "#7F1414",
+   "body": "#3D1A1A",
+   "muted": "#8A5A5A",
+   "eventBg": "#C62828",
+   "venueBg": "#7F1414",
+   "frameStyle": "CORNERS",
+   "line": "#C62828",
+   "lineWidth": 6,
+   "lineInset": 34,
+   "props": {
+    "garland": "garland-rose",
+    "flowers": "flowers-roses"
+   }
+  },
+  {
+   "id": "chandrika",
+   "nameGu": "ચાંદની",
+   "nameEn": "Moonlight",
+   "tier": "MEMBER",
+   "bg": [
+    "#ECE9FA",
+    "#D5CFF0"
+   ],
+   "headerBg": "#4527A0",
+   "ring": "#4527A0",
+   "nameText": "#311B77",
+   "body": "#2A2350",
+   "muted": "#6E66A0",
+   "eventBg": "#4527A0",
+   "venueBg": "#311B77",
+   "panel": "#FFFFFF",
+   "panelInset": 36,
+   "props": {
+    "corners": "corners-floral"
+   }
+  }
+ ],
+ "props": [
+  {
+   "id": "garland-rose",
+   "kind": "GARLAND",
+   "nameGu": "ગુલાબનો ફૂલહાર",
+   "nameEn": "Rose garland",
+   "style": "garland-rose"
+  },
+  {
+   "id": "garland-marigold",
+   "kind": "GARLAND",
+   "nameGu": "ગલગોટાનો ફૂલહાર",
+   "nameEn": "Marigold garland",
+   "style": "garland-marigold"
+  },
+  {
+   "id": "lamps-pair",
+   "kind": "LAMPS",
+   "nameGu": "બે દીવા",
+   "nameEn": "Pair of lamps",
+   "style": "lamps-pair"
+  },
+  {
+   "id": "flowers-lotus",
+   "kind": "FLOWERS",
+   "nameGu": "કમળ",
+   "nameEn": "Lotus",
+   "style": "flowers-lotus"
+  },
+  {
+   "id": "flowers-roses",
+   "kind": "FLOWERS",
+   "nameGu": "ગુલાબનાં ફૂલ",
+   "nameEn": "Roses",
+   "style": "flowers-roses"
+  },
+  {
+   "id": "corners-floral",
+   "kind": "CORNERS",
+   "nameGu": "ફૂલોની સજાવટ",
+   "nameEn": "Floral corners",
+   "style": "corners-floral"
+  }
+ ],
+ "music": []
+}
