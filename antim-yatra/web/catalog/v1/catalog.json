@@ -505,7 +505,7 @@
       "style": "lamps-pair",
       "art": {
         "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_single_jyot.webp",
-        "widthFraction": 0.12
+        "widthFraction": 0.18
       }
     },
     {
@@ -538,7 +538,7 @@
       "nameEn": "Sandle Dhup",
       "style": "lamps-pair",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_chandan.ico",
+        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_chandan.webp",
         "widthFraction": 0.12,
         "dy": 0
       }
@@ -550,7 +550,9 @@
       "nameEn": "Rose Dhup",
       "style": "lamps-pair",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_rose.webp"
+        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_rose.webp",
+        "widthFraction": 0.12,
+        "dy": 0
       }
     },
     {
@@ -560,7 +562,9 @@
       "nameEn": "Sacred Dhup",
       "style": "lamps-pair",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_sacred.webp"
+        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_sacred.webp",
+        "widthFraction": 0.12,
+        "dy": 0
       }
     },
     {
