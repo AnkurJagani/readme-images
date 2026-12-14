@@ -454,12 +454,7 @@
       "kind": "GARLAND",
       "nameGu": "ગુલાબનો ફૂલહાર",
       "nameEn": "Rose garland",
-      "style": "garland-rose",
-      "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/diya.png",
-        "widthFraction": 1.2,
-        "dy": 0
-      }
+      "style": "garland-rose"
     },
     {
       "id": "garland-marigold",
