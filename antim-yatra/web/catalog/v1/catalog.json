@@ -454,14 +454,31 @@
       "kind": "GARLAND",
       "nameGu": "ગુલાબનો ફૂલહાર",
       "nameEn": "Rose garland",
-      "style": "garland-rose"
+      "style": "garland-rose",
+      "art": { "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_red_rose.webp", "widthFraction": 1.1, "dy": 0 }
+    },
+     {
+      "id": "tropical-rose",
+      "kind": "GARLAND",
+      "nameGu": "ટ્રોપિકલ ફુલહાર",
+      "nameEn": "Tropical garland",
+      "style": "garland-rose",
+      "art": { "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_multi_rose.webp", "widthFraction": 1.2, "dy": 0 }      
+    },
+     {
+      "id": "divya-rose",
+      "kind": "GARLAND",
+      "nameGu": "દિવ્ય ફુલહાર",
+      "nameEn": "Divya garland",
+      "style": "garland-rose",
+      "art": { "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_pink_rose.webp", "widthFraction": 1.3, "dy": 0 }
     },
     {
       "id": "garland-marigold",
       "kind": "GARLAND",
       "nameGu": "ગલગોટાનો ફૂલહાર",
       "nameEn": "Marigold garland",
-      "style": "garland-marigold"
+      "style": "garland-marigold"    
     },
     {
       "id": "lamps-pair",
