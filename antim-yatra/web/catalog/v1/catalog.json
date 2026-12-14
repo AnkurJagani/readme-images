@@ -505,8 +505,7 @@
       "style": "lamps-pair",
       "art": {
         "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_single_jyot.webp",
-        "widthFraction": 1.3,
-        "dy": 0
+        "widthFraction": 0.12
       }
     },
     {
@@ -517,8 +516,7 @@
       "style": "lamps-pair",
       "art": {
         "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_multi.webp",
-        "widthFraction": 1.3,
-        "dy": 0
+        "widthFraction": 0.12
       }
     },
     {
@@ -529,7 +527,7 @@
       "style": "lamps-pair",
       "art": {
         "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_seven.webp",
-        "widthFraction": 1.3,
+        "widthFraction": 0.13,
         "dy": 0
       }
     },
@@ -541,7 +539,7 @@
       "style": "lamps-pair",
       "art": {
         "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_chandan.webp",
-        "widthFraction": 1.3,
+        "widthFraction": 0.12,
         "dy": 0
       }
     },  
