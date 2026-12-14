@@ -464,6 +464,40 @@
       "style": "garland-marigold"
     },
     {
+      "id": "garland-red-rose",
+      "kind": "GARLAND",
+      "nameGu": "Kashi Rose",
+      "nameEn": "કાશી ગુલાબ",
+      "style": "garland-rose",
+      "art": {
+        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_red_rose.webp",
+        "widthFraction": 1.2,
+        "dy": 0
+      }
+    },
+    {
+      "id": "garland-multi",
+      "kind": "GARLAND",
+      "nameGu": "મેઘનાથ",
+      "nameEn": "Meghnath",
+      "art": {
+        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_multi_rose.webp",
+        "widthFraction": 1.2,
+        "dy": 0
+      }
+    },
+    {
+      "id": "garland-divya-rose",
+      "kind": "GARLAND",
+      "nameGu": "દિવ્ય ફુલ",
+      "nameEn": "Divya Flower",
+      "art": {
+        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_pink_rose.webp",
+        "widthFraction": 1.3,
+        "dy": 0
+      }
+    },
+    {
       "id": "lamps-pair",
       "kind": "LAMPS",
       "nameGu": "બે દીવા",
@@ -485,40 +519,6 @@
       "style": "flowers-roses"
     },
     {
-      "id": "flowers-red-rose",
-      "kind": "FLOWERS",
-      "nameGu": "Kashi Rose",
-      "nameEn": "કાશી ગુલાબ",
-      "style": "garland-rose",
-      "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_red_rose.webp",
-        "widthFraction": 1.1,
-        "dy": 0
-      }
-    },
-    {
-      "id": "flowers-multi",
-      "kind": "FLOWERS",
-      "nameGu": "મેઘનાથ",
-      "nameEn": "Meghnath",
-      "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_multi_rose.webp",
-        "widthFraction": 1.2,
-        "dy": 0
-      }
-    },
-    {
-      "id": "divya-rose",
-      "kind": "FLOWERS",
-      "nameGu": "દિવ્ય ફુલ",
-      "nameEn": "Divya Flower",
-      "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_pink_rose.webp",
-        "widthFraction": 1.3,
-        "dy": 0
-      }
-    },
-    {
       "id": "corners-floral",
       "kind": "CORNERS",
       "nameGu": "ફૂલોની સજાવટ",
@@ -526,7 +526,5 @@
       "style": "corners-floral"
     }
   ],
-  "music": [
-    
-  ]
+  "music": []
 }
