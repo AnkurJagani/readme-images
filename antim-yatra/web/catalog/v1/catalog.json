@@ -552,9 +552,7 @@
       "nameEn": "Rose Dhup",
       "style": "lamps-pair",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_rose.webp",
-        "widthFraction": 1.3,
-        "dy": 0
+        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_rose.webp"
       }
     },
     {
@@ -564,9 +562,7 @@
       "nameEn": "Sacred Dhup",
       "style": "lamps-pair",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_sacred.webp",
-        "widthFraction": 1.3,
-        "dy": 0
+        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_sacred.webp"
       }
     },
     {
