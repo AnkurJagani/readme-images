@@ -502,7 +502,6 @@
       "kind": "LAMPS",
       "nameGu": "અખંડ જ્યોત",
       "nameEn": "Forever Diya",
-      "style": "lamps-pair",
       "art": {
         "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_single_jyot.webp",
         "widthFraction": 0.18
@@ -513,7 +512,6 @@
       "kind": "LAMPS",
       "nameGu": "108 જ્યોત",
       "nameEn": "108 Diya",
-      "style": "lamps-pair",
       "art": {
         "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_multi.webp",
         "widthFraction": 0.12
@@ -524,7 +522,6 @@
       "kind": "LAMPS",
       "nameGu": "સાત જ્યોત",
       "nameEn": "Seven Diya",
-      "style": "lamps-pair",
       "art": {
         "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_seven.webp",
         "widthFraction": 0.13,
@@ -536,7 +533,6 @@
       "kind": "LAMPS",
       "nameGu": "ચંદન ધૂપ",
       "nameEn": "Sandle Dhup",
-      "style": "lamps-pair",
       "art": {
         "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_chandan.webp",
         "widthFraction": 0.12,
@@ -548,10 +544,9 @@
       "kind": "LAMPS",
       "nameGu": "ગુલાબ ધૂપ",
       "nameEn": "Rose Dhup",
-      "style": "lamps-pair",
       "art": {
         "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_rose.ico",
-        "widthFraction": 0.12,
+        "widthFraction": 0.20,
         "dy": 0
       }
     },
@@ -560,7 +555,6 @@
       "kind": "LAMPS",
       "nameGu": "પવિત્ર ધૂપ",
       "nameEn": "Sacred Dhup",
-      "style": "lamps-pair",
       "art": {
         "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_sacred.webp",
         "widthFraction": 0.12,
