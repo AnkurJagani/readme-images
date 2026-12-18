@@ -536,7 +536,7 @@
       "nameEn": "Kashi Roses",
       "style": "garland-rose",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_red_rose_v2.webp",
+        "url": "/art/gl_red_rose_v2.webp",
         "widthFraction": 1.2,
         "dy": 0
       }
@@ -547,7 +547,7 @@
       "nameGu": "મેઘનાથ",
       "nameEn": "Meghnath",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_multi_rose_v2.webp",
+        "url": "/art/gl_multi_rose_v2.webp",
         "widthFraction": 1.2,
         "dy": 0
       }
@@ -558,7 +558,7 @@
       "nameGu": "દિવ્ય ફુલ",
       "nameEn": "Divya Flower",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/gl_pink_rose_v2.webp",
+        "url": "/art/gl_pink_rose_v2.webp",
         "widthFraction": 1.3,
         "dy": 0
       }
@@ -569,7 +569,7 @@
       "nameGu": "અખંડ જ્યોત",
       "nameEn": "Forever Diya",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_single_jyot.webp",
+        "url": "/art/lamp_single_jyot.webp",
         "widthFraction": 0.18
       }
     },
@@ -579,7 +579,7 @@
       "nameGu": "108 જ્યોત",
       "nameEn": "108 Diya",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_multi.webp",
+        "url": "/art/lamp_multi.webp",
         "widthFraction": 0.12
       }
     },
@@ -589,7 +589,7 @@
       "nameGu": "સાત જ્યોત",
       "nameEn": "Seven Diya",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_seven.webp",
+        "url": "/art/lamp_seven.webp",
         "widthFraction": 0.13,
         "dy": 0
       }
@@ -600,7 +600,7 @@
       "nameGu": "ચંદન ધૂપ",
       "nameEn": "Sandle Dhup",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_chandan.webp",
+        "url": "/art/lamp_chandan.webp",
         "widthFraction": 0.12,
         "dy": 0
       }
@@ -611,7 +611,7 @@
       "nameGu": "ગુલાબ ધૂપ",
       "nameEn": "Rose Dhup",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_rose.ico",
+        "url": "/art/lamp_rose.ico",
         "widthFraction": 0.2,
         "dy": 0
       }
@@ -622,7 +622,7 @@
       "nameGu": "પવિત્ર ધૂપ",
       "nameEn": "Sacred Dhup",
       "art": {
-        "url": "https://raw.githubusercontent.com/AnkurJagani/readme-images/refs/heads/main/antim-yatra/web/catalog/v1/art/lamp_sacred.webp",
+        "url": "/art/lamp_sacred.webp",
         "widthFraction": 0.12,
         "dy": 0
       }
