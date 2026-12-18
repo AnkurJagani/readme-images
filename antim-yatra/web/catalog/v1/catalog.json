@@ -464,6 +464,72 @@
       "style": "garland-marigold"
     },
     {
+      "id": "flowers-blue-orchid",
+      "kind": "GARLAND",
+      "nameGu": "નીલ ઓર્કિડ",
+      "nameEn": "Blue Orchid",
+      "art": {
+        "url": "art/fl_blue_orchid.webp",
+        "widthFraction": 1.2,
+        "dy": 0
+      }
+    },
+    {
+      "id": "flowers-pink-lily",
+      "kind": "GARLAND",
+      "nameGu": "ગુલાબી લીલી",
+      "nameEn": "Pink Lily",
+      "art": {
+        "url": "art/fl_pink_lily.webp",
+        "widthFraction": 1.2,
+        "dy": 0
+      }
+    },
+    {
+      "id": "flowers-white-rose-orchid",
+      "kind": "GARLAND",
+      "nameGu": "શ્વેત ગુલાબ ઓર્કિડ",
+      "nameEn": "Ivory & Orchid",
+      "art": {
+        "url": "art/fl_white_rose_orchid.webp",
+        "widthFraction": 1.2,
+        "dy": 0
+      }
+    },
+    {
+      "id": "flowers-purple-orchid",
+      "kind": "GARLAND",
+      "nameGu": "જાંબુડી ઓર્કિડ",
+      "nameEn": "Magenta Orchid",
+      "art": {
+        "url": "art/fl_purple_orchid.webp",
+        "widthFraction": 1.2,
+        "dy": 0
+      }
+    },
+    {
+      "id": "flowers-yellow-white-rose",
+      "kind": "GARLAND",
+      "nameGu": "પીળા-સફેદ ગુલાબ",
+      "nameEn": "Sunlit Roses",
+      "art": {
+        "url": "art/fl_yellow_white_rose.webp",
+        "widthFraction": 1.2,
+        "dy": 0
+      }
+    },
+    {
+      "id": "flowers-sky-white-rose",
+      "kind": "GARLAND",
+      "nameGu": "આસમાની ગુલાબ",
+      "nameEn": "Sky Tipped Rose",
+      "art": {
+        "url": "art/fl_sky_white_rose.webp",
+        "widthFraction": 1.2,
+        "dy": 0
+      }
+    },
+    {
       "id": "garland-red-rose",
       "kind": "GARLAND",
       "nameGu": "કાશી ગુલાબ",
