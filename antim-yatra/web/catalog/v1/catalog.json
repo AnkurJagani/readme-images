@@ -564,6 +564,18 @@
       }
     },
     {
+      "id": "lamps-pair",
+      "kind": "LAMPS",
+      "nameGu": "અખંડ જ્યોત",
+      "nameEn": "Akhand Jyot",
+      "style": "lamps-pair",
+      "art": {
+        "url": "/art/lamp_akhand_jyot.webp",
+        "widthFraction": 0.14,
+        "dy": 0
+      }
+    },
+    {
       "id": "lamps-single",
       "kind": "LAMPS",
       "nameGu": "અખંડ જ્યોત",
