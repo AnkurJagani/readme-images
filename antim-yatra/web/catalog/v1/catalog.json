@@ -615,7 +615,7 @@
       "nameEn": "Sandle Dhup",
       "art": {
         "url": "/art/lamp_chandan_v3.webp",
-        "widthFraction": 0.12,
+        "widthFraction": 0.18,
         "dy": 16
       }
     },
@@ -646,7 +646,67 @@
       "kind": "CORNERS",
       "nameGu": "ફૂલોની સજાવટ",
       "nameEn": "Floral corners",
-      "style": "corners-floral"
+      "style": "corners-floral",
+      "art": {
+        "url": "/art/corners_floral.webp",
+        "widthFraction": 0.25,
+        "dy": 0
+      }
+    },
+    {
+      "id": "corners-marigold-floral",
+      "kind": "CORNERS",
+      "nameGu": "ગલગોટા ખૂણા",
+      "nameEn": "Marigold Corners",
+      "art": {
+        "url": "/art/corners_marigold_floral.webp",
+        "widthFraction": 0.23,
+        "dy": 0
+      }
+    },
+    {
+      "id": "corners-gold-scroll",
+      "kind": "CORNERS",
+      "nameGu": "સોનેરી નક્શી",
+      "nameEn": "Golden Filigree",
+      "art": {
+        "url": "/art/corners_gold_scroll.webp",
+        "widthFraction": 0.25,
+        "dy": 0
+      }
+    },
+    {
+      "id": "corners-maroon-paisley",
+      "kind": "CORNERS",
+      "nameGu": "કંકુ કમળ",
+      "nameEn": "Crimson Lotus",
+      "art": {
+        "url": "/art/corners_maroon_paisley.webp",
+        "widthFraction": 0.24,
+        "dy": 0
+      }
+    },
+    {
+      "id": "corners-royal-arch",
+      "kind": "CORNERS",
+      "nameGu": "રાજવી મહેરાબ",
+      "nameEn": "Royal Damask",
+      "art": {
+        "url": "/art/corners_royal_arch.webp",
+        "widthFraction": 0.21,
+        "dy": 0
+      }
+    },
+    {
+      "id": "corners-bronze-vine",
+      "kind": "CORNERS",
+      "nameGu": "કાંસ્ય વેલ",
+      "nameEn": "Antique Bronze",
+      "art": {
+        "url": "/art/corners_bronze_vine.webp",
+        "widthFraction": 0.24,
+        "dy": 0
+      }
     }
   ],
   "music": []
