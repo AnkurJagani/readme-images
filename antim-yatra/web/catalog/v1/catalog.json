@@ -581,8 +581,9 @@
       "nameGu": "અખંડ જ્યોત",
       "nameEn": "Forever Diya",
       "art": {
-        "url": "/art/lamp_single_jyot.webp",
-        "widthFraction": 0.18
+        "url": "/art/lamp_single_jyot_v2.webp",
+        "widthFraction": 0.16,
+        "dy": -16
       }
     },
     {
@@ -591,8 +592,9 @@
       "nameGu": "108 જ્યોત",
       "nameEn": "108 Diya",
       "art": {
-        "url": "/art/lamp_multi.webp",
-        "widthFraction": 0.12
+        "url": "/art/lamp_multi_v2.webp",
+        "widthFraction": 0.105,
+        "dy": 50
       }
     },
     {
@@ -601,9 +603,9 @@
       "nameGu": "સાત જ્યોત",
       "nameEn": "Seven Diya",
       "art": {
-        "url": "/art/lamp_seven.webp",
-        "widthFraction": 0.13,
-        "dy": 0
+        "url": "/art/lamp_seven_v2.webp",
+        "widthFraction": 0.12,
+        "dy": 36
       }
     },
     {
@@ -612,9 +614,9 @@
       "nameGu": "ચંદન ધૂપ",
       "nameEn": "Sandle Dhup",
       "art": {
-        "url": "/art/lamp_chandan.webp",
+        "url": "/art/lamp_chandan_v2.webp",
         "widthFraction": 0.12,
-        "dy": 0
+        "dy": 36
       }
     },
     {
@@ -623,9 +625,9 @@
       "nameGu": "ગુલાબ ધૂપ",
       "nameEn": "Rose Dhup",
       "art": {
-        "url": "/art/lamp_rose.ico",
-        "widthFraction": 0.2,
-        "dy": 0
+        "url": "/art/lamp_rose_v2.webp",
+        "widthFraction": 0.105,
+        "dy": 48
       }
     },
     {
@@ -634,9 +636,9 @@
       "nameGu": "પવિત્ર ધૂપ",
       "nameEn": "Sacred Dhup",
       "art": {
-        "url": "/art/lamp_sacred.webp",
-        "widthFraction": 0.12,
-        "dy": 0
+        "url": "/art/lamp_sacred_v2.webp",
+        "widthFraction": 0.16,
+        "dy": 12
       }
     },
     {
