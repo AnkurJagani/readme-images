@@ -614,9 +614,9 @@
       "nameGu": "ચંદન ધૂપ",
       "nameEn": "Sandle Dhup",
       "art": {
-        "url": "/art/lamp_chandan_v2.webp",
+        "url": "/art/lamp_chandan_v3.webp",
         "widthFraction": 0.12,
-        "dy": 36
+        "dy": 16
       }
     },
     {
@@ -625,9 +625,9 @@
       "nameGu": "ગુલાબ ધૂપ",
       "nameEn": "Rose Dhup",
       "art": {
-        "url": "/art/lamp_rose_v2.webp",
-        "widthFraction": 0.105,
-        "dy": 48
+        "url": "/art/lamp_rose_v3.webp",
+        "widthFraction": 0.098,
+        "dy": 54
       }
     },
     {
@@ -636,9 +636,9 @@
       "nameGu": "પવિત્ર ધૂપ",
       "nameEn": "Sacred Dhup",
       "art": {
-        "url": "/art/lamp_sacred_v2.webp",
-        "widthFraction": 0.16,
-        "dy": 12
+        "url": "/art/lamp_sacred_v3.webp",
+        "widthFraction": 0.155,
+        "dy": 26
       }
     },
     {
